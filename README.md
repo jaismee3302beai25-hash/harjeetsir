@@ -1,2 +1,0 @@
-# harjeetsir
-sde practical
